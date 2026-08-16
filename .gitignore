@@ -1,4 +1,4 @@
-﻿# Exclude raw data (too large for GitHub)
+# Exclude raw data (too large for GitHub)
 Raw Data/
 *.parquet
 *.h5
@@ -8,11 +8,38 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks (optional)
+.ipynb_checkpoints/
+*.ipynb
 
 # OS
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
 
 # IDE
 .vscode/
 .idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment
+venv/
+env/
+.env
+.venv
+
+# Large files
+*.csv.gz
+*.tsv.gz
+*.zip
+*.tar.gz
