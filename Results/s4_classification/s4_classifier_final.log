@@ -1,0 +1,60 @@
+2026-08-15 09:35:26,927 - INFO - ============================================================
+2026-08-15 09:35:26,928 - INFO - S4 CLASSIFIER - FINAL VERSION
+2026-08-15 09:35:26,928 - INFO - Using direct gene symbols for all cohorts
+2026-08-15 09:35:26,928 - INFO - ============================================================
+2026-08-15 09:35:27,123 - INFO - ICGC_AU: 5/5 S4 genes found
+2026-08-15 09:35:27,184 - INFO - ICGC_CA: 5/5 S4 genes found
+2026-08-15 09:35:27,335 - INFO - GSE71729: 5/5 S4 genes found
+2026-08-15 09:35:27,453 - WARNING - GSE62452: Only 0/5 S4 genes found - skipping
+2026-08-15 09:35:27,518 - WARNING - GSE78229: Only 0/5 S4 genes found - skipping
+2026-08-15 09:35:27,902 - WARNING - EMTAB6134: Only 0/5 S4 genes found - skipping
+2026-08-15 09:35:27,922 - INFO - 
+Processing 3 cohorts: ['ICGC_AU', 'ICGC_CA', 'GSE71729']
+2026-08-15 09:35:27,922 - INFO - 
+==================================================
+2026-08-15 09:35:27,922 - INFO - Processing: ICGC_AU
+2026-08-15 09:35:27,922 - INFO - ==================================================
+2026-08-15 09:35:28,003 - INFO -   Expression shape: (20531, 177)
+2026-08-15 09:35:28,008 - INFO -   KRT14: found as gene symbol
+2026-08-15 09:35:28,010 - INFO -   KRT6A: found as gene symbol
+2026-08-15 09:35:28,013 - INFO -   TP63: found as gene symbol
+2026-08-15 09:35:28,015 - INFO -   KRT5: found as gene symbol
+2026-08-15 09:35:28,017 - INFO -   KRT17: found as gene symbol
+2026-08-15 09:35:28,024 - INFO -   S4-high: 88 samples
+2026-08-15 09:35:28,025 - INFO -   S4-low: 89 samples
+2026-08-15 09:35:28,038 - INFO - 
+==================================================
+2026-08-15 09:35:28,039 - INFO - Processing: ICGC_CA
+2026-08-15 09:35:28,039 - INFO - ==================================================
+2026-08-15 09:35:28,147 - INFO -   Expression shape: (17111, 96)
+2026-08-15 09:35:28,152 - INFO -   KRT14: found as gene symbol
+2026-08-15 09:35:28,154 - INFO -   KRT6A: found as gene symbol
+2026-08-15 09:35:28,156 - INFO -   TP63: found as gene symbol
+2026-08-15 09:35:28,157 - INFO -   KRT5: found as gene symbol
+2026-08-15 09:35:28,158 - INFO -   KRT17: found as gene symbol
+2026-08-15 09:35:28,161 - INFO -   S4-high: 48 samples
+2026-08-15 09:35:28,162 - INFO -   S4-low: 48 samples
+2026-08-15 09:35:28,169 - INFO - 
+==================================================
+2026-08-15 09:35:28,169 - INFO - Processing: GSE71729
+2026-08-15 09:35:28,170 - INFO - ==================================================
+2026-08-15 09:35:28,312 - INFO -   Expression shape: (19750, 357)
+2026-08-15 09:35:28,315 - INFO -   KRT14: found as gene symbol
+2026-08-15 09:35:28,316 - INFO -   KRT6A: found as gene symbol
+2026-08-15 09:35:28,316 - INFO -   TP63: found as gene symbol
+2026-08-15 09:35:28,316 - INFO -   KRT5: found as gene symbol
+2026-08-15 09:35:28,317 - INFO -   KRT17: found as gene symbol
+2026-08-15 09:35:28,319 - INFO -   S4-high: 178 samples
+2026-08-15 09:35:28,320 - INFO -   S4-low: 179 samples
+2026-08-15 09:35:28,330 - INFO - 
+============================================================
+2026-08-15 09:35:28,330 - INFO - S4 CLASSIFICATION COMPLETE
+2026-08-15 09:35:28,330 - INFO - ============================================================
+2026-08-15 09:35:28,337 - INFO - 
+  Cohort  Samples  Found_Genes  S4_High  S4_Low
+ ICGC_AU      177            5       88      89
+ ICGC_CA       96            5       48      48
+GSE71729      357            5      178     179
+2026-08-15 09:35:28,338 - INFO - 
+[OK] TOTAL SAMPLES CLASSIFIED: 630
+2026-08-15 09:35:28,338 - INFO - [OK] Results saved to: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Results\s4_classification

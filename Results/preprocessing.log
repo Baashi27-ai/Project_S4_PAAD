@@ -1,0 +1,17 @@
+2026-08-15 09:14:58,262 - INFO - ============================================================
+2026-08-15 09:14:58,263 - INFO - STARTING GAP 1: MULTI-COHORT PREPROCESSING
+2026-08-15 09:14:58,264 - INFO - ============================================================
+2026-08-15 09:14:58,264 - INFO - 
+[1/6] Processing ICGC-PACA-AU...
+2026-08-15 09:14:58,265 - INFO - Loading ICGC expression: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Raw Data\ICGC-PACA-AU\data_mrna_seq_v2_rsem.txt
+2026-08-15 09:14:58,966 - INFO -   Expression shape: (20531, 177)
+2026-08-15 09:14:58,966 - INFO - Loading ICGC clinical: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Raw Data\ICGC-PACA-AU\data_clinical_patient.txt
+2026-08-15 09:14:58,998 - INFO -   Clinical shape: (188, 38)
+2026-08-15 09:15:00,386 - INFO - 
+[2/6] Processing ICGC-PACA-CA...
+2026-08-15 09:15:00,386 - INFO - Loading ICGC expression: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Raw Data\ICGC-PACA-CA\data_mrna_seq_v2_rsem.txt
+2026-08-15 09:15:00,783 - INFO -   Expression shape: (17111, 96)
+2026-08-15 09:15:00,784 - INFO - Loading ICGC clinical: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Raw Data\ICGC-PACA-CA\data_clinical_patient.txt
+2026-08-15 09:15:01,294 - INFO - 
+[3/6] Processing GSE71729...
+2026-08-15 09:15:01,294 - INFO - Loading GEO expression: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Raw Data\GSE71729\GSE71729_expression_data.csv

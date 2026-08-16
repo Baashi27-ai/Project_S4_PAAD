@@ -1,0 +1,50 @@
+2026-08-15 09:38:45,139 - INFO - ============================================================
+2026-08-15 09:38:45,139 - INFO - SURVIVAL ANALYSIS — MULTI-COHORT VALIDATION
+2026-08-15 09:38:45,140 - INFO - ============================================================
+2026-08-15 09:38:45,142 - INFO - 
+############################################################
+2026-08-15 09:38:45,143 - INFO - COHORT: ICGC_AU
+2026-08-15 09:38:45,144 - INFO - ############################################################
+2026-08-15 09:38:45,144 - INFO - Loading data for ICGC_AU...
+2026-08-15 09:38:45,172 - INFO -   S4 labels: 177 samples
+2026-08-15 09:38:45,300 - INFO -   Clinical data: 188 samples, 38 features
+2026-08-15 09:39:55,573 - INFO - ============================================================
+2026-08-15 09:39:55,573 - INFO - SURVIVAL ANALYSIS — MULTI-COHORT VALIDATION
+2026-08-15 09:39:55,573 - INFO - ============================================================
+2026-08-15 09:39:55,574 - INFO - 
+############################################################
+2026-08-15 09:39:55,574 - INFO - COHORT: ICGC_AU
+2026-08-15 09:39:55,574 - INFO - ############################################################
+2026-08-15 09:39:55,575 - INFO - Loading data for ICGC_AU...
+2026-08-15 09:39:55,582 - INFO -   S4 labels: 177 samples
+2026-08-15 09:39:55,687 - INFO -   Clinical data: 188 samples, 38 features
+2026-08-15 09:39:55,718 - INFO -   Merged: 0 samples with both S4 and clinical data
+2026-08-15 09:39:55,718 - WARNING -   No survival data found in ICGC_AU
+2026-08-15 09:39:55,719 - WARNING -   Skipping ICGC_AU - insufficient data
+2026-08-15 09:39:55,719 - INFO - 
+############################################################
+2026-08-15 09:39:55,720 - INFO - COHORT: ICGC_CA
+2026-08-15 09:39:55,720 - INFO - ############################################################
+2026-08-15 09:39:55,720 - INFO - Loading data for ICGC_CA...
+2026-08-15 09:39:55,756 - INFO -   S4 labels: 96 samples
+2026-08-15 09:39:55,792 - INFO -   Clinical data: 460 samples, 11 features
+2026-08-15 09:39:55,802 - INFO -   Merged: 0 samples with both S4 and clinical data
+2026-08-15 09:39:55,802 - WARNING -   No survival data found in ICGC_CA
+2026-08-15 09:39:55,803 - WARNING -   Skipping ICGC_CA - insufficient data
+2026-08-15 09:39:55,804 - INFO - 
+############################################################
+2026-08-15 09:39:55,804 - INFO - COHORT: GSE71729
+2026-08-15 09:39:55,804 - INFO - ############################################################
+2026-08-15 09:39:55,804 - INFO - Loading data for GSE71729...
+2026-08-15 09:39:55,835 - INFO -   S4 labels: 357 samples
+2026-08-15 09:39:55,864 - INFO -   Clinical data: 357 samples, 5 features
+2026-08-15 09:39:55,888 - INFO -   Merged: 0 samples with both S4 and clinical data
+2026-08-15 09:39:55,894 - INFO -   Survival data: 0 samples with valid survival data
+2026-08-15 09:39:55,895 - WARNING -   Skipping GSE71729 - insufficient data
+2026-08-15 09:39:55,895 - INFO - 
+============================================================
+2026-08-15 09:39:55,896 - INFO - SURVIVAL ANALYSIS COMPLETE — SUMMARY
+2026-08-15 09:39:55,896 - INFO - ============================================================
+2026-08-15 09:39:55,896 - INFO - 
+[OK] Results saved to: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Results\survival_analysis
+2026-08-15 09:39:55,897 - INFO - [OK] Gap 1 — Survival Analysis COMPLETE

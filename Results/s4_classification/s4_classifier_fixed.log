@@ -1,0 +1,64 @@
+2026-08-15 09:28:45,392 - INFO - ============================================================
+2026-08-15 09:28:45,392 - INFO - S4 CLASSIFIER - FIXED
+2026-08-15 09:28:45,393 - INFO - ============================================================
+2026-08-15 09:28:45,393 - INFO - 
+[1] ICGC_AU
+2026-08-15 09:28:45,586 - INFO -   KRT14: found as gene symbol
+2026-08-15 09:28:45,588 - INFO -   KRT6A: found as gene symbol
+2026-08-15 09:28:45,590 - INFO -   TP63: found as gene symbol
+2026-08-15 09:28:45,592 - INFO -   KRT5: found as gene symbol
+2026-08-15 09:28:45,593 - INFO -   KRT17: found as gene symbol
+2026-08-15 09:28:45,600 - INFO -   5/5 genes found, 88 S4-high, 89 S4-low
+2026-08-15 09:28:45,601 - INFO - 
+[2] ICGC_CA
+2026-08-15 09:28:45,684 - INFO -   KRT14: found as gene symbol
+2026-08-15 09:28:45,686 - INFO -   KRT6A: found as gene symbol
+2026-08-15 09:28:45,688 - INFO -   TP63: found as gene symbol
+2026-08-15 09:28:45,689 - INFO -   KRT5: found as gene symbol
+2026-08-15 09:28:45,690 - INFO -   KRT17: found as gene symbol
+2026-08-15 09:28:45,693 - INFO -   5/5 genes found, 48 S4-high, 48 S4-low
+2026-08-15 09:28:45,694 - INFO - 
+[3] GSE71729
+2026-08-15 09:28:45,845 - INFO -   KRT14: found as gene symbol
+2026-08-15 09:28:45,846 - INFO -   KRT6A: found as gene symbol
+2026-08-15 09:28:45,846 - INFO -   TP63: found as gene symbol
+2026-08-15 09:28:45,847 - INFO -   KRT5: found as gene symbol
+2026-08-15 09:28:45,847 - INFO -   KRT17: found as gene symbol
+2026-08-15 09:28:45,850 - INFO -   5/5 genes found, 178 S4-high, 179 S4-low
+2026-08-15 09:28:45,851 - INFO - 
+[4] GSE62452
+2026-08-15 09:28:45,975 - INFO -   KRT14: found (probe: 7896736)
+2026-08-15 09:28:45,976 - INFO -   KRT6A: found (probe: 7896738)
+2026-08-15 09:28:45,976 - WARNING -   TP63: probe None NOT found
+2026-08-15 09:28:45,976 - WARNING -   KRT5: probe None NOT found
+2026-08-15 09:28:45,977 - WARNING -   KRT17: probe None NOT found
+2026-08-15 09:28:45,977 - ERROR - Only 2/5 genes found
+2026-08-15 09:28:45,977 - INFO - 
+[5] GSE78229
+2026-08-15 09:28:46,039 - INFO -   KRT14: found (probe: 7896736)
+2026-08-15 09:28:46,039 - INFO -   KRT6A: found (probe: 7896738)
+2026-08-15 09:28:46,040 - WARNING -   TP63: probe None NOT found
+2026-08-15 09:28:46,040 - WARNING -   KRT5: probe None NOT found
+2026-08-15 09:28:46,040 - WARNING -   KRT17: probe None NOT found
+2026-08-15 09:28:46,040 - ERROR - Only 2/5 genes found
+2026-08-15 09:28:46,041 - INFO - 
+[6] EMTAB6134
+2026-08-15 09:28:46,392 - INFO - Searching for S4 genes in EMTAB6134...
+2026-08-15 09:28:46,429 - WARNING -   KRT14: NOT found in any probe
+2026-08-15 09:28:46,465 - WARNING -   KRT6A: NOT found in any probe
+2026-08-15 09:28:46,514 - WARNING -   TP63: NOT found in any probe
+2026-08-15 09:28:46,549 - WARNING -   KRT5: NOT found in any probe
+2026-08-15 09:28:46,584 - WARNING -   KRT17: NOT found in any probe
+2026-08-15 09:28:46,585 - WARNING -   Not enough genes found for EMTAB6134 - skipping
+2026-08-15 09:28:46,612 - INFO - 
+============================================================
+2026-08-15 09:28:46,612 - INFO - S4 CLASSIFICATION COMPLETE
+2026-08-15 09:28:46,612 - INFO - ============================================================
+2026-08-15 09:28:46,621 - INFO - 
+  Cohort  Samples  Found
+ ICGC_AU      177      5
+ ICGC_CA       96      5
+GSE71729      357      5
+2026-08-15 09:28:46,621 - INFO - 
+[OK] TOTAL SAMPLES CLASSIFIED: 630
+2026-08-15 09:28:46,622 - INFO - [OK] Results saved to: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Results\s4_classification

@@ -1,0 +1,95 @@
+2026-08-15 09:25:35,801 - INFO - ============================================================
+2026-08-15 09:25:35,802 - INFO - S4 CLASSIFIER - MULTI-COHORT VALIDATION
+2026-08-15 09:25:35,802 - INFO - ============================================================
+2026-08-15 09:25:35,802 - INFO - 
+==================================================
+2026-08-15 09:25:35,803 - INFO - Processing: ICGC_AU
+2026-08-15 09:25:35,803 - INFO - ==================================================
+2026-08-15 09:25:36,768 - INFO -   Expression shape: (20531, 177)
+2026-08-15 09:25:36,796 - INFO - Computing S4 scores...
+2026-08-15 09:25:36,802 - INFO -   KRT14: found (probe: KRT14)
+2026-08-15 09:25:36,804 - INFO -   KRT6A: found (probe: KRT6A)
+2026-08-15 09:25:36,807 - INFO -   TP63: found (probe: TP63)
+2026-08-15 09:25:36,809 - INFO -   KRT5: found (probe: KRT5)
+2026-08-15 09:25:36,810 - INFO -   KRT17: found (probe: KRT17)
+2026-08-15 09:25:36,817 - INFO -   S4 threshold: 1812.5635
+2026-08-15 09:25:36,818 - INFO -   S4-high: 88 samples
+2026-08-15 09:25:36,819 - INFO -   S4-low: 89 samples
+2026-08-15 09:25:36,832 - INFO - 
+==================================================
+2026-08-15 09:25:36,832 - INFO - Processing: ICGC_CA
+2026-08-15 09:25:36,833 - INFO - ==================================================
+2026-08-15 09:25:36,909 - INFO -   Expression shape: (17111, 96)
+2026-08-15 09:25:36,915 - INFO - Computing S4 scores...
+2026-08-15 09:25:36,920 - INFO -   KRT14: found (probe: KRT14)
+2026-08-15 09:25:36,922 - INFO -   KRT6A: found (probe: KRT6A)
+2026-08-15 09:25:36,924 - INFO -   TP63: found (probe: TP63)
+2026-08-15 09:25:36,926 - INFO -   KRT5: found (probe: KRT5)
+2026-08-15 09:25:36,928 - INFO -   KRT17: found (probe: KRT17)
+2026-08-15 09:25:36,931 - INFO -   S4 threshold: 1.2891
+2026-08-15 09:25:36,932 - INFO -   S4-high: 48 samples
+2026-08-15 09:25:36,932 - INFO -   S4-low: 48 samples
+2026-08-15 09:25:36,940 - INFO - 
+==================================================
+2026-08-15 09:25:36,941 - INFO - Processing: GSE71729
+2026-08-15 09:25:36,941 - INFO - ==================================================
+2026-08-15 09:25:37,111 - INFO -   Expression shape: (19750, 357)
+2026-08-15 09:25:37,129 - INFO - Computing S4 scores...
+2026-08-15 09:25:37,134 - WARNING -   KRT14: probe A_33_P3281605 NOT found in expression data!
+2026-08-15 09:25:37,134 - WARNING -   KRT6A: probe A_33_P3281606 NOT found in expression data!
+2026-08-15 09:25:37,135 - WARNING -   TP63: probe A_33_P3281607 NOT found in expression data!
+2026-08-15 09:25:37,135 - WARNING -   KRT5: probe A_33_P3281608 NOT found in expression data!
+2026-08-15 09:25:37,135 - WARNING -   KRT17: probe A_33_P3281609 NOT found in expression data!
+2026-08-15 09:25:37,135 - ERROR - Only 0/5 S4 genes found. Results may be unreliable.
+2026-08-15 09:25:37,136 - WARNING -   Skipping GSE71729 - S4 genes not found
+2026-08-15 09:25:37,136 - INFO - 
+==================================================
+2026-08-15 09:25:37,136 - INFO - Processing: GSE62452
+2026-08-15 09:25:37,136 - INFO - ==================================================
+2026-08-15 09:25:37,270 - INFO -   Expression shape: (33298, 130)
+2026-08-15 09:25:37,289 - INFO - Computing S4 scores...
+2026-08-15 09:25:37,294 - WARNING -   KRT14: probe 7896736 NOT found in expression data!
+2026-08-15 09:25:37,295 - WARNING -   KRT6A: probe 7896738 NOT found in expression data!
+2026-08-15 09:25:37,295 - WARNING -   TP63: probe 7980829 NOT found in expression data!
+2026-08-15 09:25:37,295 - WARNING -   KRT5: probe 7980317 NOT found in expression data!
+2026-08-15 09:25:37,295 - WARNING -   KRT17: probe 7991190 NOT found in expression data!
+2026-08-15 09:25:37,296 - ERROR - Only 0/5 S4 genes found. Results may be unreliable.
+2026-08-15 09:25:37,296 - WARNING -   Skipping GSE62452 - S4 genes not found
+2026-08-15 09:25:37,296 - INFO - 
+==================================================
+2026-08-15 09:25:37,296 - INFO - Processing: GSE78229
+2026-08-15 09:25:37,296 - INFO - ==================================================
+2026-08-15 09:25:37,367 - INFO -   Expression shape: (33298, 50)
+2026-08-15 09:25:37,373 - INFO - Computing S4 scores...
+2026-08-15 09:25:37,378 - WARNING -   KRT14: probe 7896736 NOT found in expression data!
+2026-08-15 09:25:37,379 - WARNING -   KRT6A: probe 7896738 NOT found in expression data!
+2026-08-15 09:25:37,379 - WARNING -   TP63: probe 7980829 NOT found in expression data!
+2026-08-15 09:25:37,379 - WARNING -   KRT5: probe 7980317 NOT found in expression data!
+2026-08-15 09:25:37,380 - WARNING -   KRT17: probe 7991190 NOT found in expression data!
+2026-08-15 09:25:37,380 - ERROR - Only 0/5 S4 genes found. Results may be unreliable.
+2026-08-15 09:25:37,380 - WARNING -   Skipping GSE78229 - S4 genes not found
+2026-08-15 09:25:37,380 - INFO - 
+==================================================
+2026-08-15 09:25:37,380 - INFO - Processing: EMTAB6134
+2026-08-15 09:25:37,381 - INFO - ==================================================
+2026-08-15 09:25:37,741 - INFO -   Expression shape: (49386, 308)
+2026-08-15 09:25:37,748 - INFO - Computing S4 scores...
+2026-08-15 09:25:37,759 - WARNING -   KRT14: probe 7896736 NOT found in expression data!
+2026-08-15 09:25:37,760 - WARNING -   KRT6A: probe 7896738 NOT found in expression data!
+2026-08-15 09:25:37,760 - WARNING -   TP63: probe 7980829 NOT found in expression data!
+2026-08-15 09:25:37,760 - WARNING -   KRT5: probe 7980317 NOT found in expression data!
+2026-08-15 09:25:37,760 - WARNING -   KRT17: probe 7991190 NOT found in expression data!
+2026-08-15 09:25:37,761 - ERROR - Only 0/5 S4 genes found. Results may be unreliable.
+2026-08-15 09:25:37,761 - WARNING -   Skipping EMTAB6134 - S4 genes not found
+2026-08-15 09:25:37,761 - INFO - 
+============================================================
+2026-08-15 09:25:37,761 - INFO - S4 CLASSIFICATION COMPLETE - SUMMARY
+2026-08-15 09:25:37,761 - INFO - ============================================================
+2026-08-15 09:25:37,788 - INFO - 
+ Cohort  Samples  Found_Genes  S4_High  S4_Low  Threshold
+ICGC_AU      177            5       88      89  1812.5635
+ICGC_CA       96            5       48      48     1.2891
+2026-08-15 09:25:37,792 - INFO - 
+[OK] TOTAL SAMPLES CLASSIFIED: 273
+2026-08-15 09:25:37,792 - INFO - [OK] Results saved to: D:\Baashi\PAAD_Physics_Layer\PAAD FINAL FIX\Results\s4_classification
+2026-08-15 09:25:37,792 - INFO - [OK] Gap 1 - Step 2 (S4 Classification) COMPLETE
