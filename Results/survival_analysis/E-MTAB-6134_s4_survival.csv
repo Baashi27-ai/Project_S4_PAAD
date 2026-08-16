@@ -1,0 +1,309 @@
+SampleID,time,event,TumorGrade_x,TNM_Stage_x,KRAS,TP53,CDKN2A,sample_id,s4_score,s4_class,OS_Time,OS_Event,TumorGrade_y,TNM_Stage_y
+PANC189,24.28,1.0,G1,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC189,4.478458363388656,1,24.28,1,tumour grading G1,T3N1
+PANC168,20.13,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC168,2.3975271027151344,0,20.13,1,tumour grading G2,T3N1
+PANC78,12.11,1.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC78,3.12934925227919,0,12.11,1,tumour grading G3,T3N1
+PANC324,25.2,1.0,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC324,3.629291496788716,1,25.2,1,tumour grading G2,T3N1
+PANC63,9.21,1.0,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC63,4.16265776530055,1,9.21,1,tumour grading G2,T3N1
+PANC70,12.96,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC70,6.684136822521362,1,12.96,1,tumour grading G3,T3N1
+PANC184,19.44,1.0,G1,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC184,2.753979346846194,0,19.44,1,tumour grading G1,T3N1
+PANC19,130.2,1.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC19,3.566076507966393,0,130.2,1,tumour grading G2,T3N0
+PANC251,42.34,0.0,G1,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC251,3.64757532281334,1,42.34,0,tumour grading G1,T1N0
+PANC144,58.98,0.0,G1,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC144,1.98460313897094,0,58.98,0,tumour grading G1,T3N1
+PANC123,18.49,0.0,G2,T3N0,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC123,2.500550024738888,0,18.49,0,tumour grading G2,T3N0
+PANC32,1.12,1.0,G3,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC32,3.0939628210761243,0,1.12,1,tumour grading G3,T3N1
+PANC39,9.8,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC39,2.6260243485350303,0,9.8,1,tumour grading G3,T3N1
+PANC89,19.8,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC89,4.236817893499144,1,19.8,1,tumour grading G2,T3N1
+PANC4,23.13,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC4,2.296694615115294,0,23.13,1,tumour grading G1,T3N1
+PANC16,,,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC16,3.1122122554732763,0,not available,not available,tumour grading G2,T3N0
+PANC147,11.78,1.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC147,3.418101606496196,0,11.78,1,tumour grading G1,T3N0
+PANC176,24.11,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC176,4.700815163540632,1,24.11,1,tumour grading G2,T3N0
+PANC22,19.34,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a,PANC22,3.2525725850882194,0,19.34,0,tumour grading G2,T3N1
+PANC266,22.76,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC266,2.862399201314572,0,22.76,1,tumour grading G1,T3N1
+PANC304,,,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC304,3.41670178643719,0,not available,not available,tumour grading G1,T3N1
+PANC86,17.99,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC86,3.889697273929341,1,17.99,1,tumour grading G1,T3N1
+PANC218,8.91,1.0,G2,T2N0,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC218,2.746490032449786,0,8.91,1,tumour grading G2,T2N0
+PANC217,32.99,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC217,3.770337801841933,1,32.99,1,tumour grading G1,T3N1
+PANC132,19.14,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC132,2.551002769000898,0,19.14,1,tumour grading G3,T3N1
+PANC136,9.21,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC136,3.2389921810418523,0,9.21,1,tumour grading G3,T3N1
+PANC316,7.47,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC316,3.068115164459448,0,7.47,1,tumour grading G2,T3N1
+PANC134,51.38,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC134,6.743186270485144,1,51.38,0,tumour grading G3,T3N1
+PANC234,61.81,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC234,3.115119341275092,0,61.81,0,tumour grading G2,T3N1
+PANC99,20.53,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC99,4.376368338050108,1,20.53,1,tumour grading G3,T3N1
+PANC226,20.46,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC226,4.311287282654542,1,20.46,1,tumour grading G1,T3N1
+PANC9,11.05,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC9,3.2515915825945982,0,11.05,0,tumour grading G2,T3N1
+PANC222,67.07,1.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC222,3.233296128948417,0,67.07,1,tumour grading G2,T3N0
+PANC37,1.18,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC37,4.182321354792481,1,1.18,1,tumour grading G2,T3N0
+PANC8,9.01,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC8,8.551777711816799,1,9.01,1,tumour grading G2,T3N0
+PANC207,22.07,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC207,2.4926346455993,0,22.07,0,tumour grading G2,T3N1
+PANC1,10.23,1.0,G2,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC1,3.714688294112844,1,10.23,1,tumour grading G2,T2N1
+PANC241,49.9,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC241,2.67746700547941,0,49.9,1,tumour grading G2,T3N1
+PANC321,18.52,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC321,3.008900148231358,0,18.52,1,tumour grading G1,T3N1
+PANC12,24.08,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC12,4.978569652813109,1,24.08,1,tumour grading G1,T3N1
+PANC334,124.38,0.0,G2,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC334,3.5692226175964223,1,124.38,0,tumour grading G2,T2N0
+PANC191,25.76,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC191,5.37189140775849,1,25.76,0,tumour grading G1,T3N1
+PANC45,30.39,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC45,3.418838620518964,0,30.39,0,tumour grading G2,T3N0
+PANC51,59.33,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC51,3.286350095563636,0,59.33,0,tumour grading G2,T3N0
+PANC20,12.1,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC20,3.0975214242868097,0,12.1,1,tumour grading G2,T3N1
+PANC160,15.39,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC160,4.547687516162464,1,15.39,0,tumour grading G1,T3N1
+PANC320,23.75,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC320,3.458389799031186,0,23.75,1,tumour grading G1,T3N1
+PANC135,49.08,0.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC135,2.6665736505780737,0,49.08,0,tumour grading G2,T3N0
+PANC213,12.89,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC213,3.6819342685962098,1,12.89,1,tumour grading G1,T3N1
+PANC210,21.05,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC210,4.2463267037576085,1,21.05,1,tumour grading G1,T3N1
+PANC265,19.77,0.0,G1,T2N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC265,3.234256634703006,0,19.77,0,tumour grading G1,T2N0
+PANC166,21.91,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC166,4.382724211920614,1,21.91,1,tumour grading G3,T3N1
+PANC276,14.74,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC276,4.975675397966406,1,14.74,0,tumour grading G2,T3N1
+PANC44,21.94,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC44,2.980550042618694,0,21.94,1,tumour grading G1,T3N1
+PANC118,42.47,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC118,6.199154100206212,1,42.47,0,tumour grading G2,T3N1
+PANC202,6.18,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC202,2.5799943029184083,0,6.18,1,tumour grading G2,T3N1
+PANC66,42.53,1.0,G2,T1N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC66,3.411669398047482,0,42.53,1,tumour grading G2,T1N1
+PANC148,19.21,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC148,1.783939097226552,0,19.21,1,tumour grading G1,T3N1
+PANC73,42.6,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC73,3.2016984326325564,0,42.6,1,tumour grading G2,T3N1
+PANC240,21.88,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC240,4.826425123411594,1,21.88,1,tumour grading G1,T3N1
+PANC194,17.43,0.0,G1,T2N0,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC194,4.014093868814543,1,17.43,0,tumour grading G1,T2N0
+PANC161,49.7,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC161,4.107230018984255,1,49.7,0,tumour grading G1,T3N0
+PANC157,,,not available,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC157,4.357470538839092,1,not available,not available,not available,T3N0
+PANC280,12.34,0.0,G2,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC280,4.04617904625226,1,12.34,0,tumour grading G2,T2N1
+PANC164,11.78,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC164,5.621331377479816,1,11.78,1,tumour grading G2,T3N1
+PANC141,30.46,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC141,3.1181228921565483,0,30.46,1,tumour grading G1,T3N1
+PANC107,13.36,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC107,3.4808834789483543,0,13.36,0,tumour grading G2,T3N1
+PANC249,16.09,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC249,4.919914824940494,1,16.09,1,tumour grading G2,T3N1
+PANC317,,,not available,T2N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC317,3.3945273686292325,0,not available,not available,not available,T2N0
+PANC28,26.84,1.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC28,3.33612788453227,0,26.84,1,tumour grading G1,T3N0
+PANC15,35.33,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC15,5.126713876095368,1,35.33,1,tumour grading G1,T3N1
+PANC162,,,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC162,3.7617329921607903,1,not available,not available,tumour grading G1,T3N1
+PANC171,6.64,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC171,2.514122107559944,0,6.64,0,tumour grading G2,T3N1
+PANC307,75.03,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC307,4.105419374175563,1,75.03,0,tumour grading G1,T2N1
+PANC292,112.27,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC292,3.403411538033632,0,112.27,0,tumour grading G2,T3N1
+PANC38,21.09,1.0,G1,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC38,3.61142144014027,1,21.09,1,tumour grading G1,T1N0
+PANC250,8.65,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC250,5.155828055860816,1,8.65,1,tumour grading G2,T3N1
+PANC327,67.6,1.0,G1,T2N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC327,3.751878824152784,1,67.6,1,tumour grading G1,T2N0
+PANC216,28.68,1.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC216,4.357956237880684,1,28.68,1,tumour grading G1,T3N0
+PANC253,41.88,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC253,5.171535781202242,1,41.88,1,tumour grading G1,T3N1
+PANC90,19.54,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC90,5.432591333669963,1,19.54,1,tumour grading G3,T3N1
+PANC67,16.48,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC67,3.601313994902751,1,16.48,1,tumour grading G2,T3N1
+PANC212,19.28,0.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC212,2.565261759301828,0,19.28,0,tumour grading G3,T3N0
+PANC175,33.62,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC175,4.171220068574707,1,33.62,1,tumour grading G2,T3N0
+PANC323,43.42,1.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC323,2.277281446606016,0,43.42,1,tumour grading G1,T3N0
+PANC267,18.62,0.0,G1,T1N0,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC267,3.1212044478739083,0,18.62,0,tumour grading G1,T1N0
+PANC77,21.91,0.0,G2,T3N0,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC77,3.7634722175309454,1,21.91,0,tumour grading G2,T3N0
+PANC273,15.82,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC273,2.7013929290452365,0,15.82,1,tumour grading G1,T2N1
+PANC71,14.67,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC71,3.025579332799034,0,14.67,0,tumour grading G2,T3N1
+PANC285,64.28,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a,PANC285,4.599086577873032,1,64.28,1,tumour grading G1,T3N1
+PANC21,34.3,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC21,4.905286547244918,1,34.3,0,tumour grading G2,T3N1
+PANC211,20.16,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC211,2.484210973134176,0,20.16,0,tumour grading G2,T3N1
+PANC165,22.86,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a,PANC165,4.4512108662203405,1,22.86,1,tumour grading G2,T3N1
+PANC190,18.22,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC190,5.242509420508152,1,18.22,0,tumour grading G2,T3N0
+PANC61,12.03,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC61,3.9859342687939945,1,12.03,1,tumour grading G3,T3N1
+PANC181,30.07,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC181,2.790788721808466,0,30.07,1,tumour grading G2,T3N1
+PANC209,9.61,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC209,3.3093169323877176,0,9.61,1,tumour grading G1,T2N1
+PANC170,40.76,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC170,4.500858792328912,1,40.76,0,tumour grading G1,T3N1
+PANC254,11.02,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC254,7.627520683144247,1,11.02,1,tumour grading G1,T3N1
+PANC35,15.03,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC35,4.400136612057044,1,15.03,1,tumour grading G2,T3N1
+PANC288,28.98,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC288,2.592672350241788,0,28.98,1,tumour grading G1,T3N1
+PANC125,35.53,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC125,3.528201006934938,0,35.53,1,tumour grading G2,T3N1
+PANC58,37.4,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC58,3.6460446394650736,1,37.4,1,tumour grading G2,T3N1
+PANC309,20.46,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC309,5.943514630627824,1,20.46,1,tumour grading G1,T3N1
+PANC208,21.81,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a,PANC208,4.597929493484673,1,21.81,0,tumour grading G2,T3N1
+PANC286,4.08,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC286,2.701768692758718,0,4.08,1,tumour grading G2,T3N1
+PANC270,24.87,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC270,4.11595851690826,1,24.87,0,tumour grading G1,T3N0
+PANC145,25.26,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC145,3.4885251193907685,0,25.26,1,tumour grading G1,T3N1
+PANC159,33.55,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC159,2.8707989194643657,0,33.55,1,tumour grading G2,T3N1
+PANC199,10.66,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC199,2.246766730127464,0,10.66,1,tumour grading G2,T3N1
+PANC228,53.45,1.0,G1,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC228,4.902576810674736,1,53.45,1,tumour grading G1,T3N1
+PANC302,82.47,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC302,2.978861537514696,0,82.47,0,tumour grading G1,T3N1
+PANC198,7.11,1.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC198,2.573496476834228,0,7.11,1,tumour grading G3,T3N1
+PANC264,20.46,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC264,4.40968149813785,1,20.46,0,tumour grading G1,T2N1
+PANC127,21.81,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC127,4.116708428467178,1,21.81,1,tumour grading G3,T3N0
+PANC287,,,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC287,3.9116028359003097,1,not available,not available,tumour grading G1,T3N1
+PANC206,28.82,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC206,4.086393042912698,1,28.82,0,tumour grading G1,T3N1
+PANC41,11.15,1.0,G3,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC41,4.586607370082215,1,11.15,1,tumour grading G3,T3N1
+PANC261,30.43,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC261,4.79510495251566,1,30.43,1,tumour grading G1,T2N1
+PANC319,5.0,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC319,2.05045487799702,0,5,1,tumour grading G3,T3N0
+PANC142,54.11,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC142,4.7661936160440925,1,54.11,0,tumour grading G1,T2N1
+PANC129,77.37,1.0,G3,T1N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC129,2.399544530591002,0,77.37,1,tumour grading G3,T1N1
+PANC259,3.06,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC259,3.702545782058015,1,3.06,1,tumour grading G2,T3N1
+PANC258,50.63,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC258,4.315881384017246,1,50.63,0,tumour grading G1,T3N1
+PANC179,22.89,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC179,4.931306953908664,1,22.89,1,tumour grading G3,T3N1
+PANC137,11.25,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC137,5.304274130899644,1,11.25,1,tumour grading G2,T3N1
+PANC69,14.64,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC69,2.8813127982553617,0,14.64,1,tumour grading G3,T3N1
+PANC97,12.86,0.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC97,6.717908606429428,1,12.86,0,tumour grading G2,T3N0
+PANC246,33.32,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC246,4.216366728768873,1,33.32,1,tumour grading G1,T3N1
+PANC185,4.31,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC185,2.695339710391594,0,4.31,1,tumour grading G1,T3N1
+PANC54,10.16,1.0,G2,T3N0,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC54,2.269198766444956,0,10.16,1,tumour grading G2,T3N0
+PANC298,15.13,1.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC298,3.334708429696668,0,15.13,1,tumour grading G1,T3N0
+PANC233,12.4,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC233,3.7705683028415033,1,12.4,0,tumour grading G1,T3N1
+PANC113,99.93,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC113,4.03892110223794,1,99.93,0,tumour grading G2,T3N1
+PANC227,105.69,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC227,3.570050479099718,1,105.69,0,tumour grading G2,T3N1
+PANC13,24.38,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC13,3.813187258872938,1,24.38,1,tumour grading G1,T3N1
+PANC192,27.66,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC192,3.158312593104566,0,27.66,0,tumour grading G2,T3N1
+PANC23,26.91,1.0,G2,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC23,2.351670813385848,0,26.91,1,tumour grading G2,T1N0
+PANC114,3.98,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC114,3.753364969659978,1,3.98,1,tumour grading G2,T3N1
+PANC318,17.01,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC318,2.358821373265476,0,17.01,1,tumour grading G1,T3N1
+PANC272,10.1,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC272,3.1436182098834022,0,10.1,0,tumour grading G1,T3N1
+PANC260,37.01,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC260,2.974496917636776,0,37.01,0,tumour grading G1,T2N1
+PANC133,,,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC133,4.303319160951735,1,not available,not available,tumour grading G2,T3N1
+PANC53,54.73,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC53,3.309742906295365,0,54.73,0,tumour grading G1,T3N0
+PANC48,7.96,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC48,3.2160663621793217,0,7.96,0,tumour grading G3,T3N1
+PANC269,17.01,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a,PANC269,2.2679246421180244,0,17.01,0,tumour grading G1,T3N1
+PANC11,10.77,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC11,3.72769848180644,1,10.77,0,tumour grading G2,T3N1
+PANC248,20.66,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC248,4.543906571484734,1,20.66,1,tumour grading G1,T3N1
+PANC167,32.04,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC167,4.48179948950558,1,32.04,1,tumour grading G1,T2N1
+PANC201,27.3,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC201,4.709441375605389,1,27.3,0,tumour grading G2,T3N1
+PANC18,94.13,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC18,2.800870757344452,0,94.13,0,tumour grading G2,T3N1
+PANC7,28.03,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC7,4.893732854841182,1,28.03,0,tumour grading G3,T3N1
+PANC300,9.01,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC300,4.602585545649278,1,9.01,1,tumour grading G1,T2N1
+PANC225,,,not available,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC225,4.047621920984532,1,not available,not available,not available,T3N1
+PANC42,8.65,1.0,G2,T1N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC42,5.264529642949938,1,8.65,1,tumour grading G2,T1N1
+PANC220,13.29,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC220,3.618655346858388,1,13.29,1,tumour grading G3,T3N0
+PANC14,12.2,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC14,3.050455934708484,0,12.2,1,tumour grading G2,T3N1
+PANC80,16.94,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC80,4.802464433165336,1,16.94,1,tumour grading G2,T3N1
+PANC231,15.82,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC231,4.832697384823652,1,15.82,1,tumour grading G1,T2N1
+PANC200,27.8,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC200,3.485408562636124,0,27.8,0,tumour grading G2,T3N1
+PANC187,21.88,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC187,8.572756371120452,1,21.88,0,tumour grading G2,T3N1
+PANC230,38.03,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC230,2.722377998607962,0,38.03,1,tumour grading G2,T3N1
+PANC46,39.74,0.0,G1,T3N0,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC46,5.280620178422038,1,39.74,0,tumour grading G1,T3N0
+PANC279,11.64,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC279,5.657105553885641,1,11.64,0,tumour grading G1,T3N1
+PANC197,23.29,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC197,4.176976615144206,1,23.29,0,tumour grading G1,T3N1
+PANC75,10.0,1.0,G3,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC75,3.2645817644978843,0,10,1,tumour grading G3,T3N1
+PANC81,20.2,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC81,3.278432960904054,0,20.2,1,tumour grading G3,T3N1
+PANC294,37.01,1.0,G2,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC294,5.241516873086858,1,37.01,1,tumour grading G2,T2N0
+PANC109,1.64,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC109,3.34536078785706,0,1.64,0,tumour grading G2,T3N1
+PANC119,22.47,1.0,G2,T2N0,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC119,4.881558503836728,1,22.47,1,tumour grading G2,T2N0
+PANC275,11.74,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC275,4.067085646066121,1,11.74,0,tumour grading G3,T3N1
+PANC301,85.16,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC301,2.6899801413627222,0,85.16,0,tumour grading G1,T3N1
+PANC173,24.57,0.0,G1,T1N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC173,3.512217526741942,0,24.57,0,tumour grading G1,T1N0
+PANC43,12.93,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC43,2.700197354272836,0,12.93,0,tumour grading G2,T3N1
+PANC223,99.84,0.0,G1,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC223,2.232874316915336,0,99.84,0,tumour grading G1,T1N0
+PANC104,117.53,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC104,2.975736062308016,0,117.53,0,tumour grading G2,T3N0
+PANC122,46.38,1.0,G3,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC122,5.1067197179580575,1,46.38,1,tumour grading G3,T3N1
+PANC242,54.05,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC242,2.8646314374008504,0,54.05,1,tumour grading G1,T2N1
+PANC68,10.43,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC68,3.3296656092901182,0,10.43,1,tumour grading G3,T3N1
+PANC174,39.18,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC174,2.626712760329756,0,39.18,0,tumour grading G2,T3N1
+PANC263,25.56,0.0,G3,T3N0,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC263,3.3513311268438257,0,25.56,0,tumour grading G3,T3N0
+PANC149,12.6,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC149,4.9853371687480506,1,12.6,1,tumour grading G1,T2N1
+PANC60,44.31,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC60,2.387389385983634,0,44.31,1,tumour grading G2,T3N0
+PANC291,3.26,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC291,5.596243519559687,1,3.26,0,tumour grading G2,T3N1
+PANC255,56.94,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC255,3.332148004273054,0,56.94,0,tumour grading G1,T3N1
+PANC232,70.07,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC232,3.386311108794896,0,70.07,1,tumour grading G2,T3N0
+PANC36,1.35,1.0,G2,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC36,3.6164241447829264,1,1.35,1,tumour grading G2,T2N0
+PANC79,16.38,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC79,3.5686831104079646,1,16.38,1,tumour grading G2,T3N1
+PANC92,13.82,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC92,2.874227841135212,0,13.82,1,tumour grading G1,T3N1
+PANC163,46.91,0.0,G3,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC163,3.496427703490344,0,46.91,0,tumour grading G3,T1N0
+PANC257,27.53,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC257,2.86258261873867,0,27.53,1,tumour grading G2,T3N1
+PANC153,53.88,0.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC153,4.353969387804379,1,53.88,0,tumour grading G1,T3N0
+PANC188,14.08,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC188,3.599758571004388,1,14.08,1,tumour grading G2,T3N1
+PANC88,9.47,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC88,2.263343223220358,0,9.47,1,tumour grading G2,T3N1
+PANC282,109.38,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC282,3.351438210201472,0,109.38,0,tumour grading G1,T3N1
+PANC239,17.66,1.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC239,3.280838749090836,0,17.66,1,tumour grading G2,T2N1
+PANC229,18.49,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC229,4.69589455825476,1,18.49,1,tumour grading G1,T3N1
+PANC117,66.32,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC117,3.522611666078574,0,66.32,0,tumour grading G2,T3N1
+PANC121,15.92,0.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC121,4.937308787823844,1,15.92,0,tumour grading G2,T2N1
+PANC94,40.36,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC94,2.756666583991766,0,40.36,1,tumour grading G3,T3N1
+PANC131,5.92,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC131,2.1778974803126063,0,5.92,1,tumour grading G2,T3N1
+PANC140,16.22,1.0,G2,T3N0,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC140,6.11791973749043,1,16.22,1,tumour grading G2,T3N0
+PANC281,12.63,0.0,G3,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC281,4.497165587015568,1,12.63,0,tumour grading G3,T2N1
+PANC204,8.75,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC204,3.3413836448894445,0,8.75,1,tumour grading G1,T3N1
+PANC112,43.29,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC112,3.687056107706212,1,43.29,1,tumour grading G2,T3N1
+PANC295,7.3,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC295,3.652839035729136,1,7.3,1,tumour grading G1,T3N1
+PANC293,9.61,1.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC293,3.4934556084494184,0,9.61,1,tumour grading G2,T2N1
+PANC310,6.32,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC310,4.187949623115856,1,6.32,1,tumour grading G1,T3N1
+PANC331,30.2,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC331,3.073672133958812,0,30.2,0,tumour grading G1,T3N1
+PANC178,11.78,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC178,5.16093747979478,1,11.78,1,tumour grading G1,T3N1
+PANC110,93.49,0.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC110,2.824063224869276,0,93.49,0,tumour grading G2,T3N0
+PANC205,25.23,0.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC205,3.589463711517174,1,25.23,0,tumour grading G1,T3N1
+PANC177,,,not available,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC177,2.8891018906733223,0,not available,not available,not available,T3N1
+PANC172,,,not available,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC172,2.071755386146956,0,not available,not available,not available,T3N0
+PANC180,35.43,0.0,G1,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC180,3.278573516157824,0,35.43,0,tumour grading G1,T2N0
+PANC284,,,G1,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC284,3.65352158621824,1,not available,not available,tumour grading G1,T2N1
+PANC247,8.06,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC247,2.704892477372958,0,8.06,1,tumour grading G3,T3N0
+PANC332,10.33,1.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC332,5.965451825026442,1,10.33,1,tumour grading G2,T2N1
+PANC268,26.78,0.0,G3,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC268,3.173718179331354,0,26.78,0,tumour grading G3,T2N1
+PANC24,13.82,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC24,3.5488827341427283,0,13.82,1,tumour grading G2,T3N1
+PANC83,3.88,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC83,6.824906663812032,1,3.88,1,tumour grading G3,T3N1
+PANC277,13.95,0.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC277,2.812524033301206,0,13.95,0,tumour grading G3,T3N0
+PANC329,62.76,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC329,6.787283576083527,1,62.76,1,tumour grading G1,T2N1
+PANC244,5.07,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC244,3.036929301469588,0,5.07,1,tumour grading G2,T3N1
+PANC236,23.95,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC236,3.333652982933446,0,23.95,1,tumour grading G1,T3N1
+PANC126,2.86,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC126,2.9325997969881783,0,2.86,0,tumour grading G2,T3N1
+PANC283,5.79,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC283,5.968258629750499,1,5.79,1,tumour grading G2,T3N1
+PANC252,10.56,1.0,G3,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC252,3.586524140355227,1,10.56,1,tumour grading G3,T2N0
+PANC214,6.09,1.0,G1,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC214,4.36463665575282,1,6.09,1,tumour grading G1,T2N1
+PANC146,,,not available,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC146,2.985232629152746,0,not available,not available,not available,T3N1
+PANC150,43.06,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC150,3.545134709766292,0,43.06,1,tumour grading G1,T3N1
+PANC219,18.42,1.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC219,3.168889632301548,0,18.42,1,tumour grading G1,T3N0
+PANC262,38.95,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC262,3.006968939762664,0,38.95,0,tumour grading G1,T3N0
+PANC305,16.48,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC305,4.405046735214586,1,16.48,1,tumour grading G1,T3N1
+PANC289,26.51,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC289,4.944945008518154,1,26.51,1,tumour grading G1,T3N1
+PANC326,50.95,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC326,4.113869402429705,1,50.95,1,tumour grading G2,T3N1
+PANC322,60.79,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC322,4.820131365064488,1,60.79,0,tumour grading G1,T3N1
+PANC335,8.36,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC335,4.287447077726644,1,8.36,1,tumour grading G2,T3N1
+PANC186,19.8,0.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC186,6.156066927410252,1,19.8,0,tumour grading G3,T3N0
+PANC314,13.68,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC314,4.782384686998462,1,13.68,1,tumour grading G2,T3N1
+PANC308,,,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC308,3.4013238419385283,0,not available,not available,tumour grading G1,T3N1
+PANC183,,,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC183,2.6074468139457103,0,not available,not available,tumour grading G2,T3N1
+PANC274,8.06,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC274,3.728305788297239,1,8.06,0,tumour grading G1,T3N0
+PANC330,7.2,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC330,2.7555290608915683,0,7.2,1,tumour grading G1,T3N1
+PANC196,20.53,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC196,4.018938657788752,1,20.53,1,tumour grading G2,T3N1
+PANC315,12.17,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC315,3.4285074346233864,0,12.17,1,tumour grading G2,T3N1
+PANC120,31.78,1.0,G1,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC120,3.724610816980664,1,31.78,1,tumour grading G1,T3N1
+PANC203,28.98,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC203,4.124925211972322,1,28.98,0,tumour grading G2,T3N0
+PANC271,11.64,0.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC271,2.660328407627106,0,11.64,0,tumour grading G1,T3N0
+PANC182,20.07,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC182,3.1442058230847976,0,20.07,1,tumour grading G1,T3N1
+PANC152,17.3,1.0,G3,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC152,3.191584942915758,0,17.3,1,tumour grading G3,T2N1
+PANC95,11.78,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a,PANC95,4.298855725568748,1,11.78,1,tumour grading G1,T3N1
+PANC313,,,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC313,4.97665279242556,1,not available,not available,tumour grading G2,T3N1
+PANC238,11.88,1.0,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC238,2.541138523177574,0,11.88,1,tumour grading G2,T3N1
+PANC155,34.34,1.0,G2,T3N0,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC155,3.97284180938819,1,34.34,1,tumour grading G2,T3N0
+PANC325,,,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC325,3.2485538587210785,0,not available,not available,tumour grading G1,T2N1
+PANC296,6.35,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC296,4.430002134207152,1,6.35,1,tumour grading G2,T3N1
+PANC124,3.13,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC124,2.117219336907554,0,3.13,1,tumour grading G1,T3N1
+PANC138,10.59,0.0,G3,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC138,2.96939701393591,0,10.59,0,tumour grading G3,T3N1
+PANC169,30.43,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC169,2.9882786081623656,0,30.43,0,tumour grading G2,T3N1
+PANC151,35.07,1.0,G1,T2N0,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC151,2.5781302838548137,0,35.07,1,tumour grading G1,T2N0
+PANC82,40.83,0.0,G2,T1N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC82,5.028459480204679,1,40.83,0,tumour grading G2,T1N1
+PANC195,5.1,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC195,2.733804773274952,0,5.1,1,tumour grading G3,T3N1
+PANC245,24.05,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC245,2.739283164701616,0,24.05,1,tumour grading G2,T3N1
+PANC139,6.25,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a,PANC139,2.757817847331542,0,6.25,1,tumour grading G2,T3N0
+PANC328,,,not available,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC328,2.60980990152804,0,not available,not available,not available,T2N1
+PANC143,33.32,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a,PANC143,4.441344297101367,1,33.32,1,tumour grading G1,T3N1
+PANC156,11.18,1.0,G2,T3N1,not available,not available,not available,PANC156,2.424229001565726,0,11.18,1,tumour grading G2,T3N1
+PANC2,143.68,0.0,G1,T3N0,not available,not available,not available,PANC2,3.595376595281178,1,143.68,0,tumour grading G1,T3N0
+PANC57,92.3,1.0,G2,T2N0,not available,not available,not available,PANC57,3.837712422052728,1,92.3,1,tumour grading G2,T2N0
+PANC290,35.23,1.0,G2,T2N1,not available,not available,not available,PANC290,3.125023321662136,0,35.23,1,tumour grading G2,T2N1
+PANC111,22.47,1.0,G2,T3N1,not available,not available,not available,PANC111,3.195050285002448,0,22.47,1,tumour grading G2,T3N1
+PANC98,10.43,0.0,G2,T3N1,not available,not available,not available,PANC98,4.550925305467632,1,10.43,0,tumour grading G2,T3N1
+PANC100,8.16,1.0,G3,T3N1,not available,not available,not available,PANC100,3.33037267352656,0,8.16,1,tumour grading G3,T3N1
+PANC3,6.84,1.0,G2,T3N1,not available,not available,not available,PANC3,2.881242075596306,0,6.84,1,tumour grading G2,T3N1
+PANC215,,,not available,T3N0,not available,not available,not available,PANC215,2.6507080696822896,0,not available,not available,not available,T3N0
+PANC87,146.4,0.0,G2,T3N0,not available,not available,not available,PANC87,3.034865186540165,0,146.4,0,tumour grading G2,T3N0
+PANC105,117.3,0.0,G3,T3N1,not available,not available,not available,PANC105,5.99397366391825,1,117.3,0,tumour grading G3,T3N1
+PANC30,106.51,0.0,G2,T3N1,not available,not available,not available,PANC30,2.075786971521546,0,106.51,0,tumour grading G2,T3N1
+PANC128,86.78,0.0,G2,T3N0,not available,not available,not available,PANC128,3.92694049114924,1,86.78,0,tumour grading G2,T3N0
+PANC17,84.64,1.0,G1,T3N0,not available,not available,not available,PANC17,3.665882063527272,1,84.64,1,tumour grading G1,T3N0
+PANC297,75.56,0.0,G1,T3N1,not available,not available,not available,PANC297,6.681329856081254,1,75.56,0,tumour grading G1,T3N1
+PANC116,66.84,0.0,G3,T3N1,not available,not available,not available,PANC116,2.834292431708196,0,66.84,0,tumour grading G3,T3N1
+PANC303,61.45,1.0,G2,T3N0,not available,not available,not available,PANC303,3.192315747367316,0,61.45,1,tumour grading G2,T3N0
+PANC256,55.72,0.0,G2,T3N0,not available,not available,not available,PANC256,4.296436673164186,1,55.72,0,tumour grading G2,T3N0
+PANC103,52.37,1.0,G3,T3N1,not available,not available,not available,PANC103,4.136994462097114,1,52.37,1,tumour grading G3,T3N1
+PANC154,43.22,0.0,G2,T3N1,not available,not available,not available,PANC154,2.790123288029268,0,43.22,0,tumour grading G2,T3N1
+PANC115,31.97,0.0,G2,T3N1,not available,not available,not available,PANC115,3.66876719865025,1,31.97,0,tumour grading G2,T3N1
+PANC312,25.53,0.0,G1,T3N1,not available,not available,not available,PANC312,2.864021113727342,0,25.53,0,tumour grading G1,T3N1
+PANC93,24.87,1.0,G1,T3N1,not available,not available,not available,PANC93,5.207734757761068,1,24.87,1,tumour grading G1,T3N1
+PANC101,23.55,1.0,G2,T2N1,not available,not available,not available,PANC101,2.791998953264588,0,23.55,1,tumour grading G2,T2N1
+PANC29,20.13,1.0,G2,T3N1,not available,not available,not available,PANC29,4.657133511429629,1,20.13,1,tumour grading G2,T3N1
+PANC193,19.64,1.0,G1,T3N0,not available,not available,not available,PANC193,3.189067193633326,0,19.64,1,tumour grading G1,T3N0
+PANC31,12.2,1.0,G3,T3N0,not available,not available,not available,PANC31,2.245035704076824,0,12.2,1,tumour grading G3,T3N0
+PANC106,6.18,1.0,G3,T3N1,not available,not available,not available,PANC106,2.8343096127816656,0,6.18,1,tumour grading G3,T3N1
+PANC333,,,G1,T2N1,not available,not available,not available,PANC333,5.727566217387007,1,not available,not available,tumour grading G1,T2N1
+PANC108,,,not available,T3N0,not available,not available,not available,PANC108,4.568487050250853,1,not available,not available,not available,T3N0
+PANC6,45.63,0.0,G1,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC6,2.716293523936008,0,45.63,0,tumour grading G1,T3N1
+PANC311,32.73,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC311,3.269374867929692,0,32.73,1,tumour grading G2,T3N1
+PANC224,101.05,0.0,G1,T2N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC224,4.839867374166374,1,101.05,0,tumour grading G1,T2N1
+PANC221,57.89,1.0,G1,T1N0,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC221,4.787315135546161,1,57.89,1,tumour grading G1,T1N0
+PANC10,32.83,0.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC10,4.504680016395338,1,32.83,0,tumour grading G3,T3N1
+PANC65,19.24,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC65,3.584232712741376,1,19.24,1,tumour grading G2,T3N1
+PANC130,16.97,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC130,3.74472348887855,1,16.97,1,tumour grading G2,T3N1
+PANC55,7.57,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC55,3.6337007097948857,1,7.57,1,tumour grading G2,T3N1
+PANC47,6.84,1.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC47,2.859415196444316,0,6.84,1,tumour grading G3,T3N1
+PANC158,3.26,0.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC158,2.53265430778145,0,3.26,0,tumour grading G2,T3N1
+PANC306,,,not available,T2N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a,PANC306,4.141661866873245,1,not available,not available,not available,T2N1

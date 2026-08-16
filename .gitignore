@@ -1,7 +1,5 @@
 ﻿# Exclude raw data (too large for GitHub)
 Raw Data/
-*.csv
-*.tsv
 *.parquet
 *.h5
 

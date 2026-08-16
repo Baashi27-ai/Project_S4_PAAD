@@ -1,0 +1,310 @@
+SampleID,time,event,TumorGrade,TNM_Stage,KRAS,TP53,CDKN2A
+PANC189,24.28,1.0,G1,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC168,20.13,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC78,12.11,1.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC324,25.2,1.0,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC63,9.21,1.0,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC70,12.96,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC184,19.44,1.0,G1,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC19,130.2,1.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC251,42.34,0.0,G1,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC144,58.98,0.0,G1,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC123,18.49,0.0,G2,T3N0,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC32,1.12,1.0,G3,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC39,9.8,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC89,19.8,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC4,23.13,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC16,,,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC147,11.78,1.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC176,24.11,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC22,19.34,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a
+PANC266,22.76,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC304,,,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC86,17.99,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC218,8.91,1.0,G2,T2N0,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC217,32.99,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC132,19.14,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC136,9.21,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC316,7.47,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC134,51.38,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC234,61.81,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC99,20.53,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC226,20.46,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC9,11.05,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC222,67.07,1.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC37,1.18,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC8,9.01,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC207,22.07,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC1,10.23,1.0,G2,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC241,49.9,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC321,18.52,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC12,24.08,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC334,124.38,0.0,G2,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC191,25.76,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC45,30.39,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC51,59.33,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC20,12.1,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC160,15.39,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC320,23.75,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC135,49.08,0.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC213,12.89,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC210,21.05,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC265,19.77,0.0,G1,T2N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC166,21.91,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC276,14.74,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC44,21.94,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC118,42.47,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC202,6.18,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC66,42.53,1.0,G2,T1N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC148,19.21,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC73,42.6,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC240,21.88,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC194,17.43,0.0,G1,T2N0,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC161,49.7,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC157,,,not available,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC280,12.34,0.0,G2,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC164,11.78,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC141,30.46,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC107,13.36,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC249,16.09,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC317,,,not available,T2N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC28,26.84,1.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC15,35.33,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC162,,,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC171,6.64,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC307,75.03,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC292,112.27,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC38,21.09,1.0,G1,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC250,8.65,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC327,67.6,1.0,G1,T2N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC216,28.68,1.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC253,41.88,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC90,19.54,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC67,16.48,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC212,19.28,0.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC175,33.62,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC323,43.42,1.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC267,18.62,0.0,G1,T1N0,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC77,21.91,0.0,G2,T3N0,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC273,15.82,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC71,14.67,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC285,64.28,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a
+PANC21,34.3,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC211,20.16,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC165,22.86,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a
+PANC190,18.22,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC102,44.18,1.0,G2,T2N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC61,12.03,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC181,30.07,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC209,9.61,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC170,40.76,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC254,11.02,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC35,15.03,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC288,28.98,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC125,35.53,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC58,37.4,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC309,20.46,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC208,21.81,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a
+PANC286,4.08,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC270,24.87,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC145,25.26,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC159,33.55,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC199,10.66,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC228,53.45,1.0,G1,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC302,82.47,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC198,7.11,1.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC264,20.46,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC127,21.81,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC287,,,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC206,28.82,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC41,11.15,1.0,G3,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC261,30.43,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC319,5.0,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC142,54.11,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC129,77.37,1.0,G3,T1N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC259,3.06,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC258,50.63,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC179,22.89,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC137,11.25,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC69,14.64,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC97,12.86,0.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC246,33.32,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC185,4.31,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC54,10.16,1.0,G2,T3N0,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC298,15.13,1.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC233,12.4,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC113,99.93,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC227,105.69,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC13,24.38,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC192,27.66,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC23,26.91,1.0,G2,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC114,3.98,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC318,17.01,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC272,10.1,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC260,37.01,0.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC133,,,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC53,54.73,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC48,7.96,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC269,17.01,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a
+PANC11,10.77,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC248,20.66,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC167,32.04,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC201,27.3,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC18,94.13,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC7,28.03,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC300,9.01,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC225,,,not available,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC42,8.65,1.0,G2,T1N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC220,13.29,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC14,12.2,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC80,16.94,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC231,15.82,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC200,27.8,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC187,21.88,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC230,38.03,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC46,39.74,0.0,G1,T3N0,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC279,11.64,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC197,23.29,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC75,10.0,1.0,G3,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC81,20.2,1.0,G3,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC294,37.01,1.0,G2,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC109,1.64,0.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC119,22.47,1.0,G2,T2N0,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC275,11.74,0.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC301,85.16,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC173,24.57,0.0,G1,T1N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC43,12.93,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC223,99.84,0.0,G1,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC104,117.53,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC122,46.38,1.0,G3,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC242,54.05,1.0,G1,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC68,10.43,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC174,39.18,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC263,25.56,0.0,G3,T3N0,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC149,12.6,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC60,44.31,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC291,3.26,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC255,56.94,0.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC232,70.07,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC36,1.35,1.0,G2,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC79,16.38,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC92,13.82,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC163,46.91,0.0,G3,T1N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC257,27.53,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC153,53.88,0.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC188,14.08,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC88,9.47,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC282,109.38,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC239,17.66,1.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC229,18.49,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC117,66.32,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC121,15.92,0.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC94,40.36,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC131,5.92,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC140,16.22,1.0,G2,T3N0,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC281,12.63,0.0,G3,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC204,8.75,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC112,43.29,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC295,7.3,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC293,9.61,1.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC310,6.32,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC331,30.2,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC178,11.78,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC110,93.49,0.0,G2,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC205,25.23,0.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC177,,,not available,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC172,,,not available,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC180,35.43,0.0,G1,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC284,,,G1,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC247,8.06,1.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC332,10.33,1.0,G2,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC268,26.78,0.0,G3,T2N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC24,13.82,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC83,3.88,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC277,13.95,0.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC329,62.76,1.0,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC244,5.07,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC236,23.95,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC126,2.86,0.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC283,5.79,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC252,10.56,1.0,G3,T2N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC214,6.09,1.0,G1,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC146,,,not available,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC150,43.06,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC219,18.42,1.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC262,38.95,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC305,16.48,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC289,26.51,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC326,50.95,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC322,60.79,0.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC335,8.36,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC186,19.8,0.0,G3,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC314,13.68,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC308,,,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC183,,,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC274,8.06,0.0,G1,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC330,7.2,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC196,20.53,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC315,12.17,1.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC120,31.78,1.0,G1,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC203,28.98,0.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC271,11.64,0.0,G1,T3N0,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC182,20.07,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC152,17.3,1.0,G3,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC95,11.78,1.0,G1,T3N1,mutation in KRas,no mutation in TP53,mutation in CDKN2a
+PANC313,,,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC238,11.88,1.0,G2,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC155,34.34,1.0,G2,T3N0,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC325,,,G1,T2N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC296,6.35,1.0,G2,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC124,3.13,1.0,G1,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC138,10.59,0.0,G3,T3N1,no mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC169,30.43,0.0,G2,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC151,35.07,1.0,G1,T2N0,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC82,40.83,0.0,G2,T1N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC195,5.1,1.0,G3,T3N1,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC245,24.05,1.0,G2,T3N1,mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC139,6.25,1.0,G2,T3N0,mutation in KRas,mutation in TP53,no mutation in CDKN2a
+PANC328,,,not available,T2N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC143,33.32,1.0,G1,T3N1,mutation in KRas,mutation in TP53,mutation in CDKN2a
+PANC156,11.18,1.0,G2,T3N1,not available,not available,not available
+PANC2,143.68,0.0,G1,T3N0,not available,not available,not available
+PANC57,92.3,1.0,G2,T2N0,not available,not available,not available
+PANC290,35.23,1.0,G2,T2N1,not available,not available,not available
+PANC111,22.47,1.0,G2,T3N1,not available,not available,not available
+PANC98,10.43,0.0,G2,T3N1,not available,not available,not available
+PANC100,8.16,1.0,G3,T3N1,not available,not available,not available
+PANC3,6.84,1.0,G2,T3N1,not available,not available,not available
+PANC215,,,not available,T3N0,not available,not available,not available
+PANC87,146.4,0.0,G2,T3N0,not available,not available,not available
+PANC105,117.3,0.0,G3,T3N1,not available,not available,not available
+PANC30,106.51,0.0,G2,T3N1,not available,not available,not available
+PANC128,86.78,0.0,G2,T3N0,not available,not available,not available
+PANC17,84.64,1.0,G1,T3N0,not available,not available,not available
+PANC297,75.56,0.0,G1,T3N1,not available,not available,not available
+PANC116,66.84,0.0,G3,T3N1,not available,not available,not available
+PANC303,61.45,1.0,G2,T3N0,not available,not available,not available
+PANC256,55.72,0.0,G2,T3N0,not available,not available,not available
+PANC103,52.37,1.0,G3,T3N1,not available,not available,not available
+PANC154,43.22,0.0,G2,T3N1,not available,not available,not available
+PANC115,31.97,0.0,G2,T3N1,not available,not available,not available
+PANC312,25.53,0.0,G1,T3N1,not available,not available,not available
+PANC93,24.87,1.0,G1,T3N1,not available,not available,not available
+PANC101,23.55,1.0,G2,T2N1,not available,not available,not available
+PANC29,20.13,1.0,G2,T3N1,not available,not available,not available
+PANC193,19.64,1.0,G1,T3N0,not available,not available,not available
+PANC31,12.2,1.0,G3,T3N0,not available,not available,not available
+PANC106,6.18,1.0,G3,T3N1,not available,not available,not available
+PANC333,,,G1,T2N1,not available,not available,not available
+PANC108,,,not available,T3N0,not available,not available,not available
+PANC6,45.63,0.0,G1,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC311,32.73,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC224,101.05,0.0,G1,T2N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC221,57.89,1.0,G1,T1N0,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC10,32.83,0.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC65,19.24,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC130,16.97,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC55,7.57,1.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC47,6.84,1.0,G3,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC158,3.26,0.0,G2,T3N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
+PANC306,,,not available,T2N1,no mutation in KRas,no mutation in TP53,no mutation in CDKN2a
