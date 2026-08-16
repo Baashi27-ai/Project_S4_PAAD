@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or findings in your research, please cite it as follows."
+authors:
+  - family-names: "Baashi"
+    given-names: "Bhaskararao Ch"
+    email: "bhaskarch.1602@gmail.com"
+    affiliation: "Independent Researcher"
+title: "S4 Signature in Pancreatic Ductal Adenocarcinoma: A Multi-Cohort Validation Study"
+version: 1.0.0
+date-released: 2026-08-15
+url: "https://github.com/Baashi27-ai/Project_S4_PAAD"
+license: "MIT"
+keywords:
+  - pancreatic cancer
+  - PAAD
+  - biomarker
+  - survival analysis
+  - transcriptomics
+  - meta-analysis
